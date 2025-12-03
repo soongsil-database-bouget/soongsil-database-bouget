@@ -5,61 +5,33 @@
 
 ---
 
-## 📁 Repository Overview
+## Repository Overview
 
-### 🎨 Frontend
-- **URL:** https://github.com/your-org/frontend
-- **주요 내용**
-  - React / Vite 기반 웹 클라이언트
-  - Zustand 상태관리
-  - Tailwind UI 컴포넌트
-  - OAuth 로그인 연동
-
+### Frontend
+- **URL:** https://github.com/soongsil-database-bouget/frontend
 ---
 
-### ⚙️ Backend
-- **URL:** https://github.com/your-org/backend
-- **주요 내용**
-  - Spring Boot 기반 REST API
-  - JWT 인증/인가
-  - PostgreSQL + JPA
-  - 이미지/문서 처리 API
-
+### Backend
+- **URL:** https://github.com/soongsil-database-bouget/backend
 ---
 
-### 🤖 AI Module
-- **URL:** https://github.com/your-org/ai-module
-- **주요 내용**
-  - 이미지 임베딩 기반 스타일 분석
-  - Bouquet 추천 알고리즘
-  - OCR / Object Detection
-  - 모델 학습 및 Serving
-
+### AI 
+- **URL:** https://github.com/soongsil-database-bouget/AI
 ---
 
-### 🎨 Design System
-- **URL:** https://github.com/your-org/design-system
-- **주요 내용**
-  - 디자인 시스템(UI Kit)
-  - Figma 기반 컴포넌트 구조
-  - 브랜드 아이덴티티 가이드
-
+### Design 
+- **URL:** https://www.figma.com/design/BH89VoLfYDSxWWoHkbveNo/html.to.design-%E2%80%94-by-%E2%80%B9div%E2%80%BARIOTS-%E2%80%94-Import-websites-to-Figma-designs--web-html-css---Community-?node-id=0-1&p=f&t=yvdDmTz2SqgxReKG-0
 ---
 
 ## 👥 Team Members
 
 | 이름 | 역할 | 기여도 |
 |------|------|---------|
-| 홍길동 | Frontend Lead | UI/UX 개발, API 연동, 상태관리 구조 설계 |
-| 김영희 | Backend Lead | 데이터 모델링, API 설계, 인증/인가, 배포 |
-| 이철수 | AI Engineer | 이미지 분석 모델 개발, 추천 알고리즘 구축 |
-| 박민수 | Designer | 전체 UI/UX 설계, 디자인 시스템 구축 |
+| 천재민 | Frontend | UI/UX 개발, API 연동, 상태관리 구조 설계 |
+| 차준혁 | Backend | 데이터 모델링, API 설계, 인증/인가, 배포 |
+| 임서준 | AI Engineer | OpenRouter 기반 Gemini3.0 API 설계 및 배포 |
+| 한태빈 | Designer, Product Manager | UI/UX 설계 및 프로젝트 관리 |
 
 ---
 
-## 🏗️ Project Overview
-
-- 본 조직은 서비스 전체의 구조 설계·개발 기준을 통합 관리합니다.
-- 프론트/백엔드/AI/디자인이 독립 레포지토리로 구성되어 있어 병렬 개발이 가능합니다.
-- 공통 코드 스타일, 버전 규칙, 협업 규칙을 기반으로 운영합니다.
 
